@@ -1,0 +1,4 @@
+edge-tts
+pillow
+numpy
+moviepy==1.0.3
